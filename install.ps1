@@ -1,8 +1,8 @@
 # Instala la última versión de Tinta en Windows sin clonar el repositorio:
-#   irm https://raw.githubusercontent.com/__REPO__/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/Jmezas/notepad/HEAD/install.ps1 | iex
 $ErrorActionPreference = 'Stop'
 
-$repo = if ($env:TINTA_REPO) { $env:TINTA_REPO } else { '__REPO__' }
+$repo = if ($env:TINTA_REPO) { $env:TINTA_REPO } else { 'Jmezas/notepad' }
 $setup = Join-Path $env:TEMP 'Tinta-windows-setup.exe'
 
 Write-Host 'Descargando Tinta para Windows...'

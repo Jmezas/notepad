@@ -1,9 +1,9 @@
 #!/bin/sh
 # Instala la última versión de Tinta en macOS o Linux (x86_64) sin clonar el repositorio:
-#   curl -fsSL https://raw.githubusercontent.com/__REPO__/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/Jmezas/notepad/HEAD/install.sh | sh
 set -eu
 
-REPO="${TINTA_REPO:-__REPO__}"
+REPO="${TINTA_REPO:-Jmezas/notepad}"
 URL="https://github.com/$REPO/releases/latest/download"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
