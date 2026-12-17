@@ -1,20 +1,24 @@
 [package]
-name = "bloc"
-version = "0.1.0"
+name = "tinta"
+version = "0.2.0"
 edition = "2024"
+description = "Editor de texto y código multiplataforma"
+license = "MIT"
 
 [dependencies]
-base64 = "0.23.1"
-chardetng = "1.0.0"
+iced = { version = "0.14", features = ["highlighter", "tokio"] }
+rfd = "0.18"
 encoding_rs = "0.8.44"
-md-5 = "0.11.0"
-objc2 = "0.6.5"
-objc2-app-kit = "0.3.2"
-objc2-foundation = "0.3.2"
-regex = "1.13.2"
-sha1 = "0.11.0"
-sha2 = "0.11.3"
-walkdir = "3.1.1"
+chardetng = "1.0.0"
+regex = "1"
+walkdir = "2"
+base64 = "0.22"
+sha2 = "0.10"
+sha1 = "0.10"
+md-5 = "0.10"
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
 
 [profile.release]
 opt-level = "s"
@@ -22,3 +26,13 @@ lto = true
 codegen-units = 1
 strip = true
 panic = "abort"
+
+[package.metadata.deb]
+name = "tinta"
+maintainer = "Tinta"
+section = "editors"
+assets = [
+    ["target/release/tinta", "usr/bin/", "755"],
+    ["packaging/linux/tinta.desktop", "usr/share/applications/", "644"],
+    ["Resources/tinta-256.png", "usr/share/icons/hicolor/256x256/apps/tinta.png", "644"],
+]

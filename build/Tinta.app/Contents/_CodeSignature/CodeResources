@@ -3,9 +3,22 @@
 <plist version="1.0">
 <dict>
 	<key>files</key>
-	<dict/>
+	<dict>
+		<key>Resources/Tinta.icns</key>
+		<data>
+		jpE1ia5uFPKA+HpjJ5wRejj4mcM=
+		</data>
+	</dict>
 	<key>files2</key>
-	<dict/>
+	<dict>
+		<key>Resources/Tinta.icns</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			aJ58TDbhq6Xij/ScaKNrCtbbBjOF2oS5uHjpIP20iG4=
+			</data>
+		</dict>
+	</dict>
 	<key>rules</key>
 	<dict>
 		<key>^Resources/</key>
